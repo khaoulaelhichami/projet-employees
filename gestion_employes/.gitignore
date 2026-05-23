@@ -1,0 +1,9 @@
+config.properties
+/bin/
+*.class
+.settings/
+*.jar 
+.classpath
+.settings/
+bin/
+target/
